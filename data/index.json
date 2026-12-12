@@ -1,0 +1,17 @@
+{
+ "datasets": [
+  {
+   "date": "2026-12-12-05",
+   "count": 187908,
+   "bytes": 38048803,
+   "sourceSha1": "7110ffb52cab5b397a82af9dc16664939cc2a7c1"
+  },
+  {
+   "date": "2026-12-11-11",
+   "count": 187870,
+   "bytes": 38023357,
+   "sourceSha1": "38117b0c3f7ced735a7a21acdad4989790906599"
+  }
+ ],
+ "latest": "2026-12-12-05"
+}
